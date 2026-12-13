@@ -1,0 +1,43 @@
+Q21. Unique Values
+Unique set: {40, 10, 50, 20, 30}
+Unique count: 5
+
+Q22. Set Operations
+Union: {1, 2, 3, 4, 5, 6, 7, 8}
+Intersection: {4, 5}
+a - b: {1, 2, 3}
+Symmetric difference: {1, 2, 3, 6, 7, 8}
+
+Q23. Add and Remove
+Skills: {'Snowflake', 'SQL', 'Databricks', 'Python'}
+
+Q24. Common Students
+Both courses: {'Sara', 'Ahmed'}
+Exactly one course: {'Zain', 'Hamza', 'Ali', 'Usman'}
+
+Q25. Subset and Superset
+Required is subset of candidate: True
+Candidate is superset of required: True
+
+Q26. Missing Numbers
+Missing numbers: [3, 5, 7, 9]
+
+Q27. Three-Set Analysis
+In all three: {'Ahmed'}
+Python and SQL only (not AWS): {'Sara'}
+In at least two: {'Zain', 'Sara', 'Ahmed', 'Hamza'}
+
+Q28. Transaction Analysis
+On all days: {104}
+Exactly one day: [101, 102, 105, 107, 108]
+At least two days: [103, 104, 106]
+
+Q29. Access Control
+Missing permissions: {'execute'}
+Extra permissions: {'delete'}
+Fully authorized: False
+
+Q30. Customer Segmentation
+Exactly one platform: ['C1', 'C5', 'C6', 'C8']
+Exactly two platforms: ['C2', 'C3', 'C7']
+All three platforms: {'C4'}
