@@ -1,0 +1,64 @@
+Q41. Student Performance System
+Averages: {'Ali': 87.67, 'Sara': 92.67, 'Ahmed': 80.67}
+Top student: Sara
+Names tuple: ('Ali', 'Sara', 'Ahmed')
+Unique marks: [78, 80, 84, 85, 88, 90, 91, 92, 95]
+
+Q42. Employee Skills
+Common skills: {'SQL'}
+Ali-only skills: set()
+All team skills: ['AWS', 'Databricks', 'Python', 'SQL', 'Snowflake']
+Meet Python + SQL requirement: ['Ali', 'Sara']
+
+Q43. Sales Data
+Total revenue: 258000
+Top-revenue product: Laptop
+Name-to-revenue dict: {'Laptop': 240000, 'Mouse': 7500, 'Keyboard': 10500}
+Set of prices: {120000, 3500, 1500}
+
+Q44. Customer Orders
+Spending per customer: {'Ali': 5500, 'Sara': 7500, 'Ahmed': 4500}
+Top customer: Sara
+Totals in customer-ID order: (5500, 7500, 4500)
+
+Q45. Course Enrollment
+Exactly two courses: ['Ali', 'Sara', 'Zain']
+All three courses: {'Ahmed'}
+Exactly one course: set()
+Unique students: 4
+
+Q46. E-Commerce Transactions
+Total revenue: 176500
+Ali's spending: 168000
+Largest transaction: ID 101 = 123000
+Unique products: ['Keyboard', 'Laptop', 'Monitor', 'Mouse']
+
+Q47. Pipeline Monitoring
+Total processed records: 8900
+Failed pipelines: ['pipeline_2']
+Largest pipeline total: pipeline_3 = 4800
+Average records per run: {'pipeline_1': 1100.0, 'pipeline_2': 266.67, 'pipeline_3': 1600.0}
+
+Q48. Banking Transactions
+Final balances: {'Ali': 5000, 'Sara': 5000, 'Ahmed': 8000}
+Highest balance: Ahmed = 8000
+Total withdrawals: 9500
+Largest single deposit: 10000
+
+Q49. Product Recommendations
+Bought by at least two users: ['Keyboard', 'Laptop']
+Ali's wishlist minus purchases: ['Keyboard', 'Monitor']
+Shared wishlist products: ['Monitor', 'Mouse']
+All products: ['Headphones', 'Keyboard', 'Laptop', 'Monitor', 'Mouse']
+
+Q50. Final Company Analysis
+1. Payroll per department: {'Engineering': 270000, 'Analytics': 230000}
+2. Company payroll: 500000
+3. Highest-paid employee: Sara = 150000
+4. Skills shared by all: {'SQL'}
+5. Engineering-only skills: {'AWS', 'Databricks'}
+6. Remaining budget: {'Engineering': 230000, 'Analytics': 170000}
+7. Higher average salary: Engineering {'Engineering': 135000.0, 'Analytics': 115000.0}
+8. Name-to-salary: {'Ali': 120000, 'Sara': 150000, 'Ahmed': 100000, 'Zain': 130000}
+9. All unique skills: ['AWS', 'Databricks', 'Power BI', 'Python', 'SQL', 'Tableau']
+10. Combined budget 900000 sufficient for payroll 500000 : True
