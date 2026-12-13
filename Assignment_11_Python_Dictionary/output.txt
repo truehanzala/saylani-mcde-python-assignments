@@ -1,0 +1,45 @@
+Q31. Dictionary Access
+Name: Ali | Marks: 85
+City: Karachi
+
+Q32. Update Dictionary
+Updated employee: {'name': 'Sara', 'salary': 120000.0, 'department': 'Data Engineering', 'bonus': 15000}
+
+Q33. Dictionary Methods
+Keys: ['id', 'name', 'price', 'stock']
+Values: [101, 'Laptop', 120000, 5]
+Items: [('id', 101), ('name', 'Laptop'), ('price', 120000), ('stock', 5)]
+Removed stock value: 5
+Product now: {'id': 101, 'name': 'Laptop', 'price': 120000}
+
+Q34. Merge Dictionaries
+Merged: {'a': 10, 'b': 50, 'c': 30, 'd': 40}
+
+Q35. Student Marks
+Highest: 92
+Lowest: 78
+Average: 85.75
+Top student: Sara
+
+Q36. Nested Employee Records
+Sara's salary: 120000
+Ali's new salary: 92000.0
+Total payroll: 307000.0
+
+Q37. Dictionary Inversion
+Inverse: {'Ali': 'Python', 'Sara': 'SQL', 'Ahmed': 'AWS'}
+
+Q38. Order Calculation
+Subtotals: {'laptop': 240000, 'mouse': 7500, 'keyboard': 10500}
+Grand total: 258000
+After 10% discount: 232200.0
+
+Q39. Employee Performance
+Averages: {'Ali': 87.67, 'Sara': 92.33, 'Ahmed': 83.67}
+Top performer: Sara
+Highest SQL score: 92 by Sara
+
+Q40. Inventory Management
+Total inventory value: 665000
+Most valuable item (price x stock): Laptop
+Updated inventory: {'P101': {'name': 'Laptop', 'price': 120000, 'stock': 3}, 'P102': {'name': 'Mouse', 'price': 1500, 'stock': 15}, 'P103': {'name': 'Keyboard', 'price': 3500, 'stock': 10}}
