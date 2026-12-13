@@ -1,0 +1,41 @@
+Q11. Tuple Indexing
+Second: green
+Last: purple
+Middle three: ('green', 'blue', 'yellow')
+
+Q12. Tuple Unpacking
+Name: Ali | Salary: 150000
+
+Q13. Tuple Concatenation
+Combined: (10, 20, 30, 40, 50, 60)
+Reversed: (60, 50, 40, 30, 20, 10)
+
+Q14. Count and Locate
+Count of 20: 3
+First index of 20: 1
+
+Q15. Extended Tuple Unpacking
+First: 100 | Second: 200 | Last: 600
+Remaining (list): [300, 400, 500]
+
+Q16. Modify an Immutable Tuple
+Original: (10, 20, 30, 40, 50)
+New tuple: (10, 20, 300, 40, 50)
+
+Q17. Nested Tuple Access
+Sara's second score: 87
+Ali's average: 87.67
+Ahmed's highest score: 84
+
+Q18. Tuple Sorting
+Sorted by salary (desc): (('Sara', 120000), ('Ahmed', 95000), ('Ali', 80000))
+
+Q19. Tuple Matrix
+Diagonal: (2, 10, 18)
+Diagonal product: 360
+Row sums: (12, 30, 48)
+
+Q20. Inventory Tuple Challenge
+Total inventory value: 665000
+Most expensive product: Laptop
+Reversed names: ('Keyboard', 'Mouse', 'Laptop')
