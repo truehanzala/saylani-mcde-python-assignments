@@ -1,0 +1,8 @@
+Receipts for Rs. 10,000:
+  Regular  | Bill: Rs. 10,000.00 | Discount: 5% | Final: Rs. 9,500.00
+  Premium  | Bill: Rs. 10,000.00 | Discount: 10% | Final: Rs. 9,000.00
+  VIP      | Bill: Rs. 10,000.00 | Discount: 20% | Final: Rs. 8,000.00
+  Gold     | Bill: Rs. 10,000.00 | Discount: 15% | Final: Rs. 8,500.00
+
+Negative bill test:
+  VIP      | [Rejected] Bill amount cannot be negative.

@@ -1,0 +1,12 @@
+Processing payments of Rs. 2,500:
+  [Card] PAYMENT of Rs. 2,500.00 charged to card.
+  [Wallet] PAYMENT of Rs. 2,500.00 deducted from wallet.
+  [Bank Transfer] PAYMENT of Rs. 2,500.00 transferred from bank.
+  [Crypto] PAYMENT of Rs. 2,500.00 settled via crypto wallet.
+
+Refunds:
+  [Card] REFUND of Rs. 1,000.00 reversed to card.
+  [Wallet] REFUND of Rs. 500.00 credited to wallet.
+
+Invalid amount test:
+  [Bank Transfer] [Rejected] Amount must be positive (got -100).

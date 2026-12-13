@@ -1,0 +1,17 @@
+Successful deposit:
+  [OK] Deposited Rs. 3000.
+Successful withdrawal:
+  [OK] Withdrew Rs. 2000.
+Ali's balance: Rs. 6000
+
+Rejected operations:
+  [Rejected] Deposit must be positive (got -500).
+  [Rejected] Insufficient balance for Rs. 1000.
+  [Rejected] Incorrect PIN.
+  [Rejected] Incorrect PIN.
+
+Extension - why double underscores are not true security:
+  Direct mangled access acc1._BankAccount__balance = 6000
+  Double underscores only trigger name mangling (renaming). They prevent
+  accidental access and name clashes, but anyone can still reach the data
+  via '_ClassName__attr'. Python has no true private access control.

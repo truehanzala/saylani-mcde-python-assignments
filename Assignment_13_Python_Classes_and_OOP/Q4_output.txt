@@ -1,0 +1,5 @@
+Toyota Corolla for 3 days: Rs. 16000 (base 15000 + insurance 1000)
+Honda CD 70 for 3 days: Rs. 2160.0 (base 2400 - 10% discount)
+
+Invalid duration test:
+  ValueError: Rental duration must be at least 1 day.

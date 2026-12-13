@@ -1,0 +1,15 @@
+Dispatch #1:
+  [EMAIL] To inbox: Your order has been shipped.
+  [SMS] To phone: Your order has been shipped.
+  [PUSH] To app: Your order has been shipped.
+
+Dispatch #2 (WhatsApp added, dispatcher unchanged):
+  [EMAIL] To inbox: Your order is out for delivery.
+  [SMS] To phone: Your order is out for delivery.
+  [PUSH] To app: Your order is out for delivery.
+  [WHATSAPP] To chat: Your order is out for delivery.
+
+Where polymorphism occurs:
+  Inside notify_all(), the same call 'notification.send(message)' runs a
+  different send() depending on each object's class (duck typing). The
+  dispatcher never checks the type, so new channels plug in without changes.

@@ -1,0 +1,8 @@
+Circle (r=5)      -> Area: 78.5397, Perimeter: 31.4159
+Rectangle (4 x 6) -> Area: 24, Perimeter: 20
+
+Attempting to instantiate Shape directly:
+  TypeError: Can't instantiate abstract class Shape without an implementation for abstract methods 'area', 'perimeter'
+  Explanation: Shape is an abstract base class with abstract methods, so
+  Python refuses to create it. Only subclasses that implement every
+  abstract method (area and perimeter) can be instantiated.

@@ -1,0 +1,18 @@
+  [OK] Marks for Ali set to 85.
+  [OK] Marks for Sara set to 55.
+Ali: marks=85, grade=A
+Sara: marks=55, grade=C
+
+Valid update:
+  [OK] Marks for Sara set to 72.
+Sara: marks=72, grade=B
+
+Invalid update:
+  [Rejected] Invalid marks '150' for Ali. Marks must be 0-100.
+Ali: marks=85, grade=A (unchanged)
+
+Extension - direct access to __grade:
+  AttributeError: 'Student' object has no attribute '__grade'
+  Name-mangled access s1._Student__grade = A
+  Explanation: Python renames '__grade' to '_Student__grade' inside the class
+  (name mangling), so 's1.__grade' does not exist outside the class.

@@ -1,0 +1,3 @@
+ID: E100 | Name: Usman
+[Developer] ID: E101 | Name: Ali | Language: Python
+[Manager] ID: E102 | Name: Sara | Team size: 8
